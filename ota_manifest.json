@@ -1,0 +1,15 @@
+{
+  "latest": "1.5.1",
+  "min_base_version": "1.5.0",
+  "min_engine": "4.7",
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.5.1.pck",
+  "sha256": "7c66a944a7433277cdffef3d9813055fe487c77f359c950f37bbe110c405ba97",
+  "size_bytes": 962924,
+  "notes": [
+    "Duplicate Soul Card drops now fuse automatically to rank up all 30 Soul Cards from Lv.1 (1.00x) to Lv.5 \u2605MAX (2.30x + category Mastery Bonus) with instant mid-combat stat updates and Save v2 backwards-compatible persistence.",
+    "Every special passive card scales meaningfully per rank with safe caps: Second Wind (20%\u219280% HP revive + brief invuln), Whispering Mortar (wider shimmer radius + bonus LCK), Mirror Mastery (up to 5.0x reflect & 0.48s ward), Heart Saver (bonus Sub-Weapon DMG), and Spike Ward (up to 75% trap resist).",
+    "Extra copies of Lv.5 \u2605MAX Soul Cards convert automatically into Mastery Soul Gold by rarity (150G\u20131000G) with golden floating text, soul-harvest PVFX, and Gothic toast feedback.",
+    "Upgraded Pause Menu CARDS tab with rank badges, 5-pip diamond rank bar (\u25c6\u25c6\u25c6\u25c7\u25c7), live scaled stats, Next Duplicate preview, and Wiki Lv.1\u2192Lv.5 \u2605MAX scaling across all 8 locales.",
+    "Fixed EnemyBase card drop rolls so enemies drop duplicate Soul Cards for farming Lv.1\u2192Lv.5 \u2605MAX."
+  ]
+}
