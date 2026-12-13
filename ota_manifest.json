@@ -1,13 +1,13 @@
 {
-  "latest": "1.5.3",
+  "latest": "1.5.4",
   "min_base_version": "1.5.0",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.5.3.pck",
-  "sha256": "0d55b587da8d58b7a4dbb554f58de713e2cf677802b5b09c670c444d14498a2a",
-  "size_bytes": 1425436,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.5.4.pck",
+  "sha256": "9a92c4a0c7d36a241911d565d35ed9167d4c0b6038d04d8f09018b726eade3ef",
+  "size_bytes": 1428316,
   "notes": [
-    "Fixed trap and mob directional projectile orientation across Wall Turret, Thorn Dryad, Shadow Assassin, Gilded Cherub, and Abyssal Templar with sprite-native rotation offsets, flip-on-left alignment, removed Wall Turret stone blob halo, and unclipped Abyssal Templar crescent arcs.",
-    "Replaced 68 mismatched, duplicate, and UI-button icons across Vesper's Shop and all 10 equipment slots (Weapons, Armors, Accessories, Consumables, Helms, Cloaks, Gauntlets, Boots, Talismans, and Auras) with crisp 32\u00d732 CC0 RPG pixel art icons and updated Credits.",
-    "Hardened Android OTA and Update Checker networking with TLS 1.2, ACCESS_NETWORK_STATE permission, diagnostic error codes, and automatic itch.io Wharf fallback."
+    "Expanded Soul Card MAX Rank from Lv.5 to Lv.10 \u2605MAX across all 30 Soul Cards, preserving Lv.1-Lv.5 multipliers (1.00x-2.30x) and scaling Lv.6-Lv.10 smoothly to 3.60x with upgraded Lv.10 Mastery Bonuses and Mastery Soul Gold overflow.",
+    "Extended all special passive cards cleanly through Lv.10 within safe gameplay caps (Second Wind up to 95% HP revive, Spike Ward capped at 75% trap resist + up to +12 DEF, Mirror Mastery up to 5.75x reflect, Heart Saver up to +58% sub-weapon DMG, Arcane Overdrive capped at 75% MP discount, and Shadow Step capped at -65% dash cooldown).",
+    "Upgraded Pause Menu CARDS tab with 10-pip diamond rank bars (\u25c6\u25c6\u25c6\u25c6\u25c6 \u25c6\u25c6\u25c6\u25c6\u25c6) on both card list rows and the detail panel, updated GameHUD rank-up toasts (Lv.X / 10 & Lv.10 \u2605MAX), and updated Wiki Lv.1 \u2192 Lv.10 \u2605MAX scaling across all 8 locales."
   ]
 }
