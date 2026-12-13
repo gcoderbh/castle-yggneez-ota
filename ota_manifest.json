@@ -1,13 +1,13 @@
 {
-  "latest": "1.5.4",
+  "latest": "1.5.5",
   "min_base_version": "1.5.0",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.5.4.pck",
-  "sha256": "9a92c4a0c7d36a241911d565d35ed9167d4c0b6038d04d8f09018b726eade3ef",
-  "size_bytes": 1428316,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.5.5.pck",
+  "sha256": "95366ce007b48660b2c2473d4b6434d218ae6a4b2866fcbed12f1371b0ca308f",
+  "size_bytes": 1432732,
   "notes": [
-    "Expanded Soul Card MAX Rank from Lv.5 to Lv.10 \u2605MAX across all 30 Soul Cards, preserving Lv.1-Lv.5 multipliers (1.00x-2.30x) and scaling Lv.6-Lv.10 smoothly to 3.60x with upgraded Lv.10 Mastery Bonuses and Mastery Soul Gold overflow.",
-    "Extended all special passive cards cleanly through Lv.10 within safe gameplay caps (Second Wind up to 95% HP revive, Spike Ward capped at 75% trap resist + up to +12 DEF, Mirror Mastery up to 5.75x reflect, Heart Saver up to +58% sub-weapon DMG, Arcane Overdrive capped at 75% MP discount, and Shadow Step capped at -65% dash cooldown).",
-    "Upgraded Pause Menu CARDS tab with 10-pip diamond rank bars (\u25c6\u25c6\u25c6\u25c6\u25c6 \u25c6\u25c6\u25c6\u25c6\u25c6) on both card list rows and the detail panel, updated GameHUD rank-up toasts (Lv.X / 10 & Lv.10 \u2605MAX), and updated Wiki Lv.1 \u2192 Lv.10 \u2605MAX scaling across all 8 locales."
+    "Tapping the Title Screen OTA Update Banner now immediately starts the OTA download in the Patch Notes overlay without a second button press, while opening Patch Notes via the version pill stays browse-only.",
+    "Hidden the idle 0% progress bar whenever OTA is idle, offline, or waiting to start, and locked the Check for Updates button while a check is in flight to prevent duplicate requests.",
+    "Promoted OtaPatchManager to Autoload #1 with _init() boot-time .pck mounting and updated the completion CTA (CLOSE & APPLY UPDATE) to cleanly exit on Android or auto-relaunch on Desktop so every Autoload boots from the new patch."
   ]
 }
