@@ -1,14 +1,14 @@
 {
-  "latest": "1.6.0",
+  "latest": "1.6.1",
   "min_base_version": "1.5.0",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.0.pck",
-  "sha256": "032b6e11d67a9cde485d2bcad667b9d15b339cbfc1b36cd8fcae9d46a95497e5",
-  "size_bytes": 2059252,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.1.pck",
+  "sha256": "3d9afde78c6f438a847f21d845816b5f8c93e0c0872581f2ff10ff3e99c01d83",
+  "size_bytes": 2419660,
   "notes": [
-    "Added 18 progressive boss-gated rare crafting recipes across all 10 equipment slots (Weapons, Armors, Helms, Cloaks, Gauntlets, Boots, Accessories, Talismans, and Auras) unlocking at 1-12 defeated bosses with localized seal badges.",
-    "Added Lv.10 \u2605MAX Equipped Soul Card Awakened Specials for all 30 Soul Cards with real combat, mobility, defense, magic, and loot procs, displayed in PauseMenu CARDS and WikiOverlay.",
-    "Added 6 ultra-rare 0.05% Beast Combat Pet Companions (Crimson Familiar, Shadow Pup, Plague Nibbler, Bramble Gel, Astral Weaver, Iron Tuskling) with Save v2 persistence, PauseMenu EQUIP Pet slot, Bestiary tags, and live PetCompanion AI.",
-    "Hardened Title Screen Continue guard, room-entry safe spawns and 1.0s mob/trap grace, death-freeze recovery, per-save Daily Check-In, UI scrollbar preservation across all menus, and clearer WingSealGate hints across all 8 locales."
+    "Moved Daily Check-In strictly in-game (Pause Menu) with full per-save slot reset isolation on New Game and Save Reset.",
+    "Added 25 Gothic Trophies (1,000 XP) showcase to the Title Screen and Pause Menu.",
+    "Added the Dual Studio Splash Screen (Ezy Journey \u2022 CodeLibeye) on boot.",
+    "Added Crash/Diagnostics Support ID in Settings and OTA-safe dynamic autoload compatibility for v1.5.0+ installs."
   ]
 }
