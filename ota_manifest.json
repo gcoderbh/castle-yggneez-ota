@@ -1,14 +1,13 @@
 {
-  "latest": "1.6.1",
-  "min_base_version": "1.5.0",
+  "latest": "1.6.2",
+  "min_base_version": "1.6.2",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.1.pck",
-  "sha256": "3d9afde78c6f438a847f21d845816b5f8c93e0c0872581f2ff10ff3e99c01d83",
-  "size_bytes": 2419660,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.2.pck",
+  "sha256": "07d16a55464ea16f0e922bba96f299d768de15e45f3b743fb5ead31458a9cd81",
+  "size_bytes": 2156000,
   "notes": [
-    "Moved Daily Check-In strictly in-game (Pause Menu) with full per-save slot reset isolation on New Game and Save Reset.",
-    "Added 25 Gothic Trophies (1,000 XP) showcase to the Title Screen and Pause Menu.",
-    "Added the Dual Studio Splash Screen (Ezy Journey \u2022 CodeLibeye) on boot.",
-    "Added Crash/Diagnostics Support ID in Settings and OTA-safe dynamic autoload compatibility for v1.5.0+ installs."
+    "Upgraded OTA hot-patch pipeline to pack authentic compiled .gdc script bytecode so script updates override cleanly on Android.",
+    "Added automatic cleanup of stale legacy user://daily_checkin.cfg and .json files on startup in DailyCheckInManager.",
+    "Aligned min_base_version to 1.6.2 across OTA manifest and all 4 release builds."
   ]
 }
