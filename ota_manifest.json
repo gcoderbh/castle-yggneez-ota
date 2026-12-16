@@ -1,13 +1,13 @@
 {
-  "latest": "1.6.5",
-  "min_base_version": "1.6.2",
+  "latest": "1.6.6",
+  "min_base_version": "1.6.5",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.5.pck",
-  "sha256": "ef620b119895c9b25b76f6e62ebd21afebb2d81187e20153de6e6db08884267f",
-  "size_bytes": 2162204,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.6.pck",
+  "sha256": "5f7947ef90b0f96161f111f842697727a21fe874b6ce00ab69429088c8cddac0",
+  "size_bytes": 2353860,
   "notes": [
-    "Fixed Android Daily Check-In false offline sync errors by disabling gzip on Cloudflare HTTPRequest calls, adding a /v1/config server_utc JSON fallback, guarding verified time against late failed callbacks, and triggering RemoteConfigManager retry on Retry.",
-    "Hardened OTA dynamic autoload bootstrapping in OtaPatchManager and GameState with compiled .gdc fallback lookup so post-v1.6.0 services always instantiate on Android OTA upgrades.",
-    "Enabled Android VIBRATE permission across both APK and Google Play Store AAB presets to eliminate SecurityException crashes in haptic feedback."
+    "Removed the bare VersionManager reference in OtaPatchManager so Godot never pre-caches base-APK autoload bytecode before OTA patch mounting in _init().",
+    "All subsequent autoloads (including DailyCheckInManager, GameState, VersionManager, and RemoteConfigManager) now cleanly execute overridden .gdc bytecode from mounted OTA patches.",
+    "Raised OTA min_base_version to 1.6.5 and added permanent headless compiled .gdc boot-override regression tests."
   ]
 }
