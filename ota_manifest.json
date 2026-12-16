@@ -1,13 +1,14 @@
 {
-  "latest": "1.6.2",
+  "latest": "1.6.3",
   "min_base_version": "1.6.2",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.2.pck",
-  "sha256": "07d16a55464ea16f0e922bba96f299d768de15e45f3b743fb5ead31458a9cd81",
-  "size_bytes": 2156000,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.3.pck",
+  "sha256": "f9870bf9b2623965e0d891ba0fff77a4a1b2eca7f4e9024c68890b5e465cc096",
+  "size_bytes": 2170692,
   "notes": [
-    "Upgraded OTA hot-patch pipeline to pack authentic compiled .gdc script bytecode so script updates override cleanly on Android.",
-    "Added automatic cleanup of stale legacy user://daily_checkin.cfg and .json files on startup in DailyCheckInManager.",
-    "Aligned min_base_version to 1.6.2 across OTA manifest and all 4 release builds."
+    "Fixed Android touch-drag, mouse wheel, and gamepad/keyboard scrolling in the Trophies (Achievements) overlay.",
+    "Fixed TouchScrollHelper so display-only ProgressBars never block touch-drag scrolling.",
+    "Audited and hardened every scrollable list screen across the UI so selecting or refreshing items never resets scroll position to top.",
+    "Delivered via compiled .gdc OTA hot-patch compatible with v1.6.2 base installs."
   ]
 }
