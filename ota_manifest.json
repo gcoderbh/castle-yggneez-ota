@@ -1,14 +1,14 @@
 {
-  "latest": "1.6.3",
+  "latest": "1.6.4",
   "min_base_version": "1.6.2",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.3.pck",
-  "sha256": "f9870bf9b2623965e0d891ba0fff77a4a1b2eca7f4e9024c68890b5e465cc096",
-  "size_bytes": 2170692,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.4.pck",
+  "sha256": "96e0e722cc0880f949e19aadc804fa0189b9a9c6e1519df6dadd6971575a9aed",
+  "size_bytes": 2349604,
   "notes": [
-    "Fixed Android touch-drag, mouse wheel, and gamepad/keyboard scrolling in the Trophies (Achievements) overlay.",
-    "Fixed TouchScrollHelper so display-only ProgressBars never block touch-drag scrolling.",
-    "Audited and hardened every scrollable list screen across the UI so selecting or refreshing items never resets scroll position to top.",
-    "Delivered via compiled .gdc OTA hot-patch compatible with v1.6.2 base installs."
+    "Increased starting Hearts and Max Hearts by +20 (30 -> 50) for smoother early sub-weapon play while keeping existing saves intact.",
+    "Rebalanced non-boss enemy attack damage to 0.5x (Easy), 0.75x (Normal), and 1.0x (Nightmare) across contact, melee, and projectile hits while keeping all Boss attack scaling untouched.",
+    "Upgraded Daily Check-In with HTTPS server-verified UTC time and monotonic elapsed tracking to block device clock-forward and offline date-cheat exploits, with localized Retry UX across all 8 languages.",
+    "Added RSA-2048 signed Remote Balance Config (ezy-config-v1) with offline bundled defaults, strict safe clamping, tamper quarantine + CONFIG_TAMPERED telemetry, and instant signed server_utc sync for Daily Check-In."
   ]
 }
