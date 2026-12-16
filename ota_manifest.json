@@ -1,14 +1,13 @@
 {
-  "latest": "1.6.4",
+  "latest": "1.6.5",
   "min_base_version": "1.6.2",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.4.pck",
-  "sha256": "96e0e722cc0880f949e19aadc804fa0189b9a9c6e1519df6dadd6971575a9aed",
-  "size_bytes": 2349604,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.5.pck",
+  "sha256": "ef620b119895c9b25b76f6e62ebd21afebb2d81187e20153de6e6db08884267f",
+  "size_bytes": 2162204,
   "notes": [
-    "Increased starting Hearts and Max Hearts by +20 (30 -> 50) for smoother early sub-weapon play while keeping existing saves intact.",
-    "Rebalanced non-boss enemy attack damage to 0.5x (Easy), 0.75x (Normal), and 1.0x (Nightmare) across contact, melee, and projectile hits while keeping all Boss attack scaling untouched.",
-    "Upgraded Daily Check-In with HTTPS server-verified UTC time and monotonic elapsed tracking to block device clock-forward and offline date-cheat exploits, with localized Retry UX across all 8 languages.",
-    "Added RSA-2048 signed Remote Balance Config (ezy-config-v1) with offline bundled defaults, strict safe clamping, tamper quarantine + CONFIG_TAMPERED telemetry, and instant signed server_utc sync for Daily Check-In."
+    "Fixed Android Daily Check-In false offline sync errors by disabling gzip on Cloudflare HTTPRequest calls, adding a /v1/config server_utc JSON fallback, guarding verified time against late failed callbacks, and triggering RemoteConfigManager retry on Retry.",
+    "Hardened OTA dynamic autoload bootstrapping in OtaPatchManager and GameState with compiled .gdc fallback lookup so post-v1.6.0 services always instantiate on Android OTA upgrades.",
+    "Enabled Android VIBRATE permission across both APK and Google Play Store AAB presets to eliminate SecurityException crashes in haptic feedback."
   ]
 }
