@@ -1,13 +1,13 @@
 {
-  "latest": "1.6.6",
+  "latest": "1.6.7",
   "min_base_version": "1.6.5",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.6.pck",
-  "sha256": "5f7947ef90b0f96161f111f842697727a21fe874b6ce00ab69429088c8cddac0",
-  "size_bytes": 2353860,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.7.pck",
+  "sha256": "3d2d93bc754565218e2a028d35c602ed2ffc6f6d25e6d325e5ac10fb55ea2546",
+  "size_bytes": 2421628,
   "notes": [
-    "Removed the bare VersionManager reference in OtaPatchManager so Godot never pre-caches base-APK autoload bytecode before OTA patch mounting in _init().",
-    "All subsequent autoloads (including DailyCheckInManager, GameState, VersionManager, and RemoteConfigManager) now cleanly execute overridden .gdc bytecode from mounted OTA patches.",
-    "Raised OTA min_base_version to 1.6.5 and added permanent headless compiled .gdc boot-override regression tests."
+    "Added RSA-2048 signed in-game Gift Code redemption (Pause Menu -> Gift Code) supporting Gold, Items, Materials, exact-level Cards (including Lv.10 MAX), and Pets across all 8 languages.",
+    "Added dynamic Type 2 Online Items (online_*) persisted in user://online_items/catalog.json and per-save online_item_defs so event gear survives offline restarts and Cloud Save transfers.",
+    "Hardened CloudSaveManager and the Android GPGS v2 plugin so empty fresh installs and transient cloud load errors can never overwrite existing cloud saves."
   ]
 }
