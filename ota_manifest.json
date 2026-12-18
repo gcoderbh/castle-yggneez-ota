@@ -3,8 +3,8 @@
   "min_base_version": "1.6.5",
   "min_engine": "4.7",
   "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.9.pck",
-  "sha256": "639578288a45945b6729343ae49533db52ac8aa8c200119f819367cfd9eb27e2",
-  "size_bytes": 5333856,
+  "sha256": "dbe11296816ff0f28b3c2331f4f31a573871f0163d1a6c48b09855e43d0833c4",
+  "size_bytes": 7049300,
   "notes": [
     "Expanded Free-to-Try & Web Demo to all of Wings 1-3 (40 rooms, including Ruined Sanctuary, Fallen Seraph boss & Lunar Grip), triggering Full Unlock cleanly at Wing 4 Grand Chapel across all 8 languages.",
     "Fixed Fallen Seraph Sentinel AI with full gravity, active ground chase, platform drop-through/ledge descent, stuck-recovery, and floor-snapped flame pillars (no more floating pillars).",
