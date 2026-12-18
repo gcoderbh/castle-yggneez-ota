@@ -1,13 +1,15 @@
 {
-  "latest": "1.6.7",
+  "latest": "1.6.9",
   "min_base_version": "1.6.5",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.7.pck",
-  "sha256": "3d2d93bc754565218e2a028d35c602ed2ffc6f6d25e6d325e5ac10fb55ea2546",
-  "size_bytes": 2421628,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.9.pck",
+  "sha256": "639578288a45945b6729343ae49533db52ac8aa8c200119f819367cfd9eb27e2",
+  "size_bytes": 5333856,
   "notes": [
-    "Added RSA-2048 signed in-game Gift Code redemption (Pause Menu -> Gift Code) supporting Gold, Items, Materials, exact-level Cards (including Lv.10 MAX), and Pets across all 8 languages.",
-    "Added dynamic Type 2 Online Items (online_*) persisted in user://online_items/catalog.json and per-save online_item_defs so event gear survives offline restarts and Cloud Save transfers.",
-    "Hardened CloudSaveManager and the Android GPGS v2 plugin so empty fresh installs and transient cloud load errors can never overwrite existing cloud saves."
+    "Expanded Free-to-Try & Web Demo to all of Wings 1-3 (40 rooms, including Ruined Sanctuary, Fallen Seraph boss & Lunar Grip), triggering Full Unlock cleanly at Wing 4 Grand Chapel across all 8 languages.",
+    "Fixed Fallen Seraph Sentinel AI with full gravity, active ground chase, platform drop-through/ledge descent, stuck-recovery, and floor-snapped flame pillars (no more floating pillars).",
+    "Fixed Throwing Axe collision physics so axes pass through walls and low ceilings on rise/apex and only break on solid terrain after descending below the 45-degree downward angle from launch.",
+    "Added 3 new EPIC/LEGENDARY sub-weapons \u2014 Radiant Cross, Reaper Scythe, and Crimson Chalice \u2014 obtainable via Bram crafting and Vesper's Shop with full 8-language localization.",
+    "Fixed Android Play Store main-menu reopen & GPGS v2 sign-in reliability: removed duplicate boot interactive sign-in, guarded concurrent Cloud Save pulls/pushes, recovered SplashScreen cloud-conflict modals with instant Continue button refresh, and hardened TitleScreen touch handling with a double-fire-safe fallback."
   ]
 }
