@@ -1,15 +1,13 @@
 {
-  "latest": "1.8.0",
+  "latest": "1.8.1",
   "min_base_version": "1.6.5",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.8.0.pck",
-  "sha256": "48307cf37a320b037c178d4e7c7017a2a34c8887c83b498c71fb3f4fba0ff0a8",
-  "size_bytes": 10186140,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.8.1.pck",
+  "sha256": "8acb98637b0d76f32578ffbea8ac06ade9daed6ad60b8f1649c1ab10e86beb23",
+  "size_bytes": 9907864,
   "notes": [
-    "Completed PC Keyboard & Gamepad Input Overhaul with native Gamepad A/B confirm & cancel across all menus and Warp Map, Quick-Heal (Q/H/LT/R3), live keyboard/gamepad prompt switching, and full focus-safe scrolling.",
-    "Added Aegis of Eclipse Relic unified onto regular Attack (J / X / Square / ATK): time a slash to deflect parryable projectiles (+10 MP, +20 ULT, True DMG + Aura Break) or trigger Perfect Parry Clashes (0 DMG, CLING! spark, +15 MP, +25 ULT, Boss Guard Break) with no extra Parry button.",
-    "Overhauled all 15 bosses with Anti-Facetank phase gates, Dark Shimmer Aura counterplay, destructible Eclipse Crystals, directional Knight Guard stances, gold-flashed anti-hug telegraphs, uncropped Nyxarion framing, and DLC 2 grounding polish.",
-    "Added Level 9 Ultimate Awakening (with 9-wave preview) and Segmented Ultimate Radial Light Burst (R / L3 / ULT) charged by kills, melee hits, Perfect Parries, and projectile deflects.",
-    "Expanded Daily Check-In to 14 days with first-load auto-popup and animated claim reveal across all 8 languages, and fixed OTA base-binary interactable & InputMap compatibility for seamless v1.6.5-1.7.0 -> v1.8.0 in-app updates."
+    "Upgraded Android Google Play In-App Updates to Soft-Immediate mode (GodotPlayInAppUpdatePlugin): prefers Play Core's native full-screen Immediate update flow on launch while allowing players to dismiss and keep playing.",
+    "Added a persistent Title Screen UPDATE AVAILABLE pill localized across all 8 languages (EN, TH, JA, ZH-CN, KO, ES, FR, PT-BR) to re-launch a dismissed Play Store update anytime in one tap.",
+    "Hardened Play Core update lifecycle with automatic DEVELOPER_TRIGGERED_UPDATE_IN_PROGRESS resume on app focus, automatic Flexible fallback when Immediate is unavailable, and single-flight session guards."
   ]
 }
