@@ -1,14 +1,15 @@
 {
-  "latest": "1.6.10",
+  "latest": "1.7.0",
   "min_base_version": "1.6.5",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.6.10.pck",
-  "sha256": "1be5a0dfd0a3c65c6be27ca4e33d8c623a83af08cab85f7e1862bdb524bce7b0",
-  "size_bytes": 7180968,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.7.0.pck",
+  "sha256": "e8971e64454b80b44cdc1c05283c1ce793153afc41d608821fa836ee70e997ba",
+  "size_bytes": 9824036,
   "notes": [
-    "Unified player attacks under a single-source AttackPhase (ANTICIPATION/ACTIVE/RECOVERY) phase-locking attack frames and Slash VFX across all weapon speeds and air attacks, fixed BoneKnight premature windup and duplicate hitbox, and ensured active hitboxes cancel immediately on hurt, dash, stagger, or death.",
-    "Added anti-corner-trap and fair enemy cadence improvements: proximity crowd attack pacing (0.42s stagger), mandatory post-attack enemy cooldowns, invuln-safe contact/poison checks, shorter 0.20s hurt hitstun with reliable post-hit i-frames, recovery Dash Cancel, and Wall-Backed Forward Phase-Dash.",
-    "Normalized 1x baseline equipment and combat balance: tuned fast-weapon DPS outliers and proportional forge scaling, added smooth DEF diminishing returns above 35 with a 32% threat floor (keeping starter Wings untouched), and capped melee lifesteal at 4%/hit and 6%/sec.",
-    "Added offline-safe RSA-2048 IAP refund revocation checks (ezy-revoke-v1, fail-open offline) with automatic Wing 1 Sanctuary Hub save relocation for refunded trial saves."
+    "Added DLC 2: The Abyssal Eclipse (PC & Full Paid Mobile, Wings 14-15, 24 handcrafted rooms, 218 total castle rooms) with 3 multi-phase bosses, 4 monsters + Lv.10 Soul Cards, 3 endgame +5 Awakening weapons, 2 sub-weapons, 2 relics, Eclipse Owl pet, Boss Rush gauntlets, 4 Memory Echoes, and 300% Mastery tracking.",
+    "Fixed PC Parallax right-edge black void across all 218 rooms at 16:9, 21:9, and Fullscreen while preserving Android 60 FPS battery optimizations (stretch_shrink=2, pre-blurred foregrounds, zero mobile shaders).",
+    "Added full Gamepad menu navigation & B/Start close, PC Display Mode (Windowed/Borderless/Fullscreen + F11/Alt+Enter), Interactive Warp Map Preview with pin highlight & tether, live HP/MP bars in Items tab, Level Cap 99, Boss Defeated reward banner, and floating Diamond interactable cues (1-time permanent hide).",
+    "Reduced melee VFX clutter for crystal-clear boss telegraphs, tuned early Bats (1-hit Normal) & Mushroom poison hitboxes, upgraded Flying Skull + 11 crisp PixelLab boss portraits, replaced jump/impact SFX with gothic foley (zero DSP), added unique boss dialogue across all 8 locales, enforced 12/12 Echoes for True Ending, and raised base Combat Pet drop rate to 0.1% (0.001).",
+    "Hardened Google Play In-App Update plugin lifecycle, signal observability, and session guards across Android Play Store builds."
   ]
 }
