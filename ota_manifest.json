@@ -1,15 +1,14 @@
 {
-  "latest": "1.8.2",
+  "latest": "1.8.3",
   "min_base_version": "1.6.5",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.8.2.pck",
-  "sha256": "5d08d11438250b37fe62e3058e61f678ff70a7db6bb2760ae35117800b41ac7f",
-  "size_bytes": 10309740,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.8.3.pck",
+  "sha256": "f9345eafe573e418d54709e1b1eced82f7b609c40d07da2d132067230a6a62ff",
+  "size_bytes": 10360000,
   "notes": [
-    "Added the Sanctuary Chronicler quest to earn the Aegis of Eclipse Parry Relic, and tightened skill-based Attack-to-Parry timing for crisper deflections and clashes.",
-    "Added Curse and Petrify status ailments with distinct visual character tints, localized status HUD indicators, dedicated cures, and deduplicated status-immunity gear across all 8 languages (EN, TH, JA, ZH-CN, KO, ES, FR, PT-BR).",
-    "Refined attack slash VFX for cleaner combat readability, restricted Ultra screen shockwaves to critical hits, and added knockback shadow-dissolve monster death animations.",
-    "Steepened Monster Evolution difficulty scaling, scaled spike trap damage by Castle Wing, and added DLC 2 spike gauntlets.",
-    "Centered Castle Map zoom on the player, fixed bottom-drop Free-to-Try gate pushback, hardened Continue empty-save guards with New-Game-only Difficulty lock, and fixed standing-on-revealed-chest interact and Frame-1 right-door parallax."
+    "Updated Lord Malakor's dialogue portrait with a crisp Fire Knight pixel-art portrait matching his in-game sprite.",
+    "Refined Attack-to-Parry (Aegis of Eclipse) to reflect enemy bullet projectiles only with a sharp skill-based deflect window, instant chain-deflect reset on success, strong counter damage, and updated descriptions across all 8 languages.",
+    "Overhauled all 15 bosses with a steeper 5x HP curve from Wing 1, 2x boss damage, 10% HP invulnerability phase cycles with rotating signature bursts, early-break Eclipse Crystal and golden counter-bullet counterplay, Lord Malakor crescent sword-waves and Shadowstep combos, and expanded multi-phase attack patterns.",
+    "Fixed floating skull enemy hitboxes (Floating Skull, Medusa Head, and Lunar Wisp) to track their visible skull centers 1:1 across hover, bob, and flip animations."
   ]
 }
