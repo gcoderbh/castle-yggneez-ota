@@ -1,15 +1,15 @@
 {
-  "latest": "1.7.0",
+  "latest": "1.8.0",
   "min_base_version": "1.6.5",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.7.0.pck",
-  "sha256": "e8971e64454b80b44cdc1c05283c1ce793153afc41d608821fa836ee70e997ba",
-  "size_bytes": 9824036,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.8.0.pck",
+  "sha256": "48307cf37a320b037c178d4e7c7017a2a34c8887c83b498c71fb3f4fba0ff0a8",
+  "size_bytes": 10186140,
   "notes": [
-    "Added DLC 2: The Abyssal Eclipse (PC & Full Paid Mobile, Wings 14-15, 24 handcrafted rooms, 218 total castle rooms) with 3 multi-phase bosses, 4 monsters + Lv.10 Soul Cards, 3 endgame +5 Awakening weapons, 2 sub-weapons, 2 relics, Eclipse Owl pet, Boss Rush gauntlets, 4 Memory Echoes, and 300% Mastery tracking.",
-    "Fixed PC Parallax right-edge black void across all 218 rooms at 16:9, 21:9, and Fullscreen while preserving Android 60 FPS battery optimizations (stretch_shrink=2, pre-blurred foregrounds, zero mobile shaders).",
-    "Added full Gamepad menu navigation & B/Start close, PC Display Mode (Windowed/Borderless/Fullscreen + F11/Alt+Enter), Interactive Warp Map Preview with pin highlight & tether, live HP/MP bars in Items tab, Level Cap 99, Boss Defeated reward banner, and floating Diamond interactable cues (1-time permanent hide).",
-    "Reduced melee VFX clutter for crystal-clear boss telegraphs, tuned early Bats (1-hit Normal) & Mushroom poison hitboxes, upgraded Flying Skull + 11 crisp PixelLab boss portraits, replaced jump/impact SFX with gothic foley (zero DSP), added unique boss dialogue across all 8 locales, enforced 12/12 Echoes for True Ending, and raised base Combat Pet drop rate to 0.1% (0.001).",
-    "Hardened Google Play In-App Update plugin lifecycle, signal observability, and session guards across Android Play Store builds."
+    "Completed PC Keyboard & Gamepad Input Overhaul with native Gamepad A/B confirm & cancel across all menus and Warp Map, Quick-Heal (Q/H/LT/R3), live keyboard/gamepad prompt switching, and full focus-safe scrolling.",
+    "Added Aegis of Eclipse Relic unified onto regular Attack (J / X / Square / ATK): time a slash to deflect parryable projectiles (+10 MP, +20 ULT, True DMG + Aura Break) or trigger Perfect Parry Clashes (0 DMG, CLING! spark, +15 MP, +25 ULT, Boss Guard Break) with no extra Parry button.",
+    "Overhauled all 15 bosses with Anti-Facetank phase gates, Dark Shimmer Aura counterplay, destructible Eclipse Crystals, directional Knight Guard stances, gold-flashed anti-hug telegraphs, uncropped Nyxarion framing, and DLC 2 grounding polish.",
+    "Added Level 9 Ultimate Awakening (with 9-wave preview) and Segmented Ultimate Radial Light Burst (R / L3 / ULT) charged by kills, melee hits, Perfect Parries, and projectile deflects.",
+    "Expanded Daily Check-In to 14 days with first-load auto-popup and animated claim reveal across all 8 languages, and fixed OTA base-binary interactable & InputMap compatibility for seamless v1.6.5-1.7.0 -> v1.8.0 in-app updates."
   ]
 }
