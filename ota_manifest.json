@@ -1,14 +1,13 @@
 {
-  "latest": "1.8.3",
+  "latest": "1.8.4",
   "min_base_version": "1.6.5",
   "min_engine": "4.7",
-  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.8.3.pck",
-  "sha256": "f9345eafe573e418d54709e1b1eced82f7b609c40d07da2d132067230a6a62ff",
-  "size_bytes": 10360000,
+  "pck_url": "https://raw.githubusercontent.com/gcoderbh/castle-yggneez-ota/main/patch_1.8.4.pck",
+  "sha256": "47650307469c61279e9713a24d973f6ca2c5a1df2dff5105e66985495d2fcb48",
+  "size_bytes": 10361056,
   "notes": [
-    "Updated Lord Malakor's dialogue portrait with a crisp Fire Knight pixel-art portrait matching his in-game sprite.",
-    "Refined Attack-to-Parry (Aegis of Eclipse) to reflect enemy bullet projectiles only with a sharp skill-based deflect window, instant chain-deflect reset on success, strong counter damage, and updated descriptions across all 8 languages.",
-    "Overhauled all 15 bosses with a steeper 5x HP curve from Wing 1, 2x boss damage, 10% HP invulnerability phase cycles with rotating signature bursts, early-break Eclipse Crystal and golden counter-bullet counterplay, Lord Malakor crescent sword-waves and Shadowstep combos, and expanded multi-phase attack patterns.",
-    "Fixed floating skull enemy hitboxes (Floating Skull, Medusa Head, and Lunar Wisp) to track their visible skull centers 1:1 across hover, bob, and flip animations."
+    "Added native Google Play In-App Review support after major boss victories and general stability polish.",
+    "Added non-intrusive review cooldowns so players are never interrupted during active combat, boss fights, cutscenes, or menus.",
+    "Hardened platform service reliability and release stability across Android and Desktop builds."
   ]
 }
